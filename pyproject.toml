@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hmm-regimes"
+version = "1.0.0"
+description = "Gaussian hidden Markov model for market regime detection — Baum-Welch, Viterbi, and forward-backward implemented from scratch on NumPy"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Dmitri De Freitas", email = "d.defreitas@wustl.edu" }]
+keywords = ["hmm", "hidden-markov-model", "regime-detection", "quantitative-finance", "baum-welch", "viterbi"]
+dependencies = ["numpy>=1.24"]
+
+[project.urls]
+Homepage = "https://dmitridefreitas.com/lab/regimes"
+Repository = "https://github.com/dmitridefreitas-dev/hmm-regime-detection"
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
